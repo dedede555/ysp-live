@@ -7,10 +7,10 @@ PROJECT_DIR="$ROOT_DIR/ysp-live-main"
 DATA_DIR="$PROJECT_DIR/data"
 PORT="8767"
 # 项目压缩包下载源：优先 GitHub 直连，失败/过慢时自动切换国内可访问的加速镜像
-REPO_ZIP="https://codeload.github.com/tmxk2020/ysp-live/zip/refs/heads/main"
+REPO_ZIP="https://codeload.github.com/dedede555/ysp-live/zip/refs/heads/main"
 REPO_MIRRORS="
-https://gh-proxy.com/https://github.com/tmxk2020/ysp-live/archive/refs/heads/main.zip
-https://github.com/tmxk2020/ysp-live/archive/refs/heads/main.zip
+https://gh-proxy.com/https://github.com/dedede555/ysp-live/archive/refs/heads/main.zip
+https://github.com/dedede555/ysp-live/archive/refs/heads/main.zip
 "
 
 say() { printf '%s\n' "$*"; }
