@@ -49,7 +49,7 @@ sh -c "$(wget -O- https://cdn.jsdelivr.net/gh/tmxk2020/ysp-live@main/install.sh)
 GitHub 直连：
 
 ```sh
-sh -c "$(wget -O- https://raw.githubusercontent.com/tmxk2020/ysp-live/main/install.sh)"
+sh -c "$(wget -O- https://raw.githubusercontent.com/ysp-live/ysp-live/main/install.sh)"
 ```
 
 > 安装脚本已针对国内网络做下载加速与自动切换；若脚本拉取失败，可改用上面的另一条命令，或手动 `git clone` 后执行 `docker compose up -d --build`。
